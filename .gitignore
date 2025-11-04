@@ -1,0 +1,44 @@
+notepad .gitignore
+```
+
+**Paste this:**
+```
+# Virtual Environment
+venv/
+env/
+ENV/
+
+# Environment Variables (SENSITIVE - DO NOT COMMIT!)
+.env
+
+# Python Cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Data files (optional - comment out if you want to include sample data)
+data/raw/*.csv
+data/processed/*.csv
+
+# Logs
+logs/*.log
+*.log
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Jupyter Notebooks
+.ipynb_checkpoints/
+
+# Distribution / packaging
+dist/
+build/
+*.egg-info/
